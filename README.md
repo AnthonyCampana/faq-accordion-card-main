@@ -28,17 +28,19 @@ Users should be able to:
 
 ### Screenshot
 
- ![](./screenshots/Screen%20Shot%202024-01-26%20at%2013.45.38.png)
- ![](./screenshots/Screen%20Shot%202024-01-26%20at%2013.45.22.png)
+##### Desktop
+![](./screenshots/desktop-design-1.png)
+![](./screenshots/desktop-design-2.png)
 
- ![](./screenshots/Screen%20Shot%202024-01-26%20at%2014.02.42.png)
- ![](./screenshots/Screen%20Shot%202024-01-26%20at%2014.02.37.png)
+#### Mobile 
+![](./screenshots/mobile-design-1.png)
+![](./screenshots/mobile-design-2.png)
 
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Add solution URL here](https://github.com/AnthonyCampana/faq-accordion-card-main)
+- Live Site URL: [Add live site URL here](https://anthonycampana.github.io/faq-accordion-card-main/)
 
 ## My process
 
@@ -58,7 +60,6 @@ Users should be able to:
 - [Example resource 1](https://developer.mozilla.org/en-US/) - 
 
 ## Author
-
-- Website - [Add your name here](https://www.your-site.com)
+- Website - [Anthony Campana](https://anthonycampana.pythonanywhere.com/)
 - Frontend Mentor - [@AnthonyCampana](https://www.frontendmentor.io/profile/yourusername)
 
